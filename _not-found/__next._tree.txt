@@ -1,0 +1,3 @@
+:HL["/DannyGlam_WebSite/_next/static/chunks/a997022b6ae86c56.css","style"]
+:HL["/DannyGlam_WebSite/_next/static/chunks/a14b00c079ed4dbc.css","style"]
+0:{"buildId":"RCkPdiyOfdv9rIjf6ZLWS","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"/_not-found","paramType":null,"paramKey":"/_not-found","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
